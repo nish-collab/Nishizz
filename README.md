@@ -1,0 +1,2 @@
+# Nishizz
+first repository
